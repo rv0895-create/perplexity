@@ -1,0 +1,4 @@
+# TrendMachine reference universe (~297 large-cap US tickers).
+# This stub file is empty in git — populate locally from inputs/297.md on
+# your source workstation, or from the per-day cached_dates_297.coverage.csv.
+# One ticker per line, comments starting with # ignored.

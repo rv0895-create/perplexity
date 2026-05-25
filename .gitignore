@@ -1,0 +1,63 @@
+# ---- Secrets / env ----
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# ---- Editors / OS ----
+.vscode/*
+!.vscode/settings.example.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- TrendMachine data / artifacts (NEVER commit these) ----
+prediction/data/
+data/polygon/
+data/zip1m/
+data/raw/
+data/cache/
+**/datasets/*.csv
+**/datasets/*.parquet
+**/datasets/*.feather
+**/runs/
+**/models/artifacts/*.npz
+**/models/artifacts/*.joblib
+**/models/artifacts/*.pkl
+**/features/cache/
+**/labels/cache/
+
+# Allow small manifest/coverage JSONs that document datasets
+!**/datasets/*.manifest.json
+!**/models/artifacts/*manifest.json
+!**/config/*.coverage.csv
+
+# ---- Migration bundles / archives ----
+*.zip
+*.tar
+*.tar.gz
+*.7z
+prediction_not_on_git_*/
+
+# ---- Logs ----
+*.log
+logs/
